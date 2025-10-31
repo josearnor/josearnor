@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3> Preencha o formulário</h3>
+    <form>
+        <fieldset>
+        <legend>Dados Pessoais</legend>  
+                <label for="Nomedeusuario">Digite o nome do usuario</label> 
+                <input type="text" placeholder="Digite seu nome"> <br> <br>
+                <input type="email" placeholder="Digite seu email"> <br> <br>
+                <input type="password" placeholder="Informe sua senha"> <br> <br>
+                <input type="date" placeholder="Escolha a data"> <br> <br>
+                <input type="checkbox" name="aceito" required> Aceito os termos <br> <br>
+                <button type="submit"> Enviar formulário </button>
+        </fieldset>
+    </form>
+</body>
+</html>
